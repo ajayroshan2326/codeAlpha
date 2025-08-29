@@ -1,0 +1,10 @@
+101,Standard,1000.0,true
+102,Standard,1000.0,true
+103,Standard,1000.0,true
+104,Standard,1000.0,true
+201,Deluxe,2000.0,false
+202,Deluxe,2000.0,true
+203,Deluxe,2000.0,true
+301,Suite,3000.0,true
+302,Suite,3000.0,true
+303,Suite,3000.0,true
